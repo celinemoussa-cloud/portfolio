@@ -77,7 +77,7 @@
     display: flex; align-items: center; justify-content: center;
     font-size: 28px; font-weight: 700; color: var(--accent);
   }
-  .shot img { width: 100%; height: 100%; object-fit: cover; }
+  .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
   .card .body { padding: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
   .card h3 { font-size: 18px; }
   .card p { color: var(--muted); font-size: 14px; }
@@ -105,7 +105,7 @@
   <!-- Intro + Contact -->
   <header>
     <h1>Hi, I'm Celine.</h1>
-    <div class="title">Student at UC Berkeley · Software Developer</div>
+    <div class="title">EECS Student at UC Berkeley</div>
     <p class="intro">I build web and software projects that are simple to use and fun to make.</p>
     <div class="links">
       <a class="btn primary" href="https://www.linkedin.com/in/celine-moussa-3858092b9/" target="_blank" rel="noopener">LinkedIn</a>
@@ -118,7 +118,7 @@
     <h2>Projects</h2>
     <div class="projects">
       <a class="card" href="https://playchomp.vercel.app/" target="_blank" rel="noopener">
-        <div class="shot">Crawl</div>
+        <div class="shot"><img src="images/crawl.jpg" alt="Crawl homepage"></div>
         <div class="body">
           <h3>Crawl</h3>
           <p>A tile-based game where you chomp your way through the hiring pipeline: collect connections, land a referral and clear three interview rounds to get the offer.</p>
@@ -127,7 +127,7 @@
         </div>
       </a>
       <a class="card" href="https://crave-pi-sage.vercel.app/" target="_blank" rel="noopener">
-        <div class="shot">Crave</div>
+        <div class="shot"><img src="images/crave.jpg" alt="Crave homepage"></div>
         <div class="body">
           <h3>Crave</h3>
           <p>A restaurant discovery web app that ranks Berkeley spots for your taste, budget and plans, from date night to a quick bite.</p>
